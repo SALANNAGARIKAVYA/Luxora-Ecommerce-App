@@ -1,0 +1,6 @@
+{
+  "name": "Vantage India | Premium Indian E-Commerce Platform",
+  "description": "Premium Indian e-commerce experience featuring all product collections, light mode theme, INR currency (₹), Razorpay/UPI checkout guide, Delhivery logistics, and GST compliance overview.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
